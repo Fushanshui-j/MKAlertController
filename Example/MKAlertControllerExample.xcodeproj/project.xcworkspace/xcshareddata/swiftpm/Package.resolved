@@ -1,0 +1,42 @@
+{
+  "originHash" : "291e835befb02b78160639808a44823a33715309f7548d49a233b1b20d9eb567",
+  "pins" : [
+    {
+      "identity" : "mkextensions",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Fushanshui-j/MKExtensions.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "7b39b841e86fe941790cb81b67c0cae8dd6ad451"
+      }
+    },
+    {
+      "identity" : "mkimagetitlebutton",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Fushanshui-j/MKImageTitleButton.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "a423836eb8e7de281cb85e6b43c019e2c8b1663d"
+      }
+    },
+    {
+      "identity" : "snapkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SnapKit/SnapKit.git",
+      "state" : {
+        "revision" : "e27a338a03a5f388de759da63f9baf7988ed9e00",
+        "version" : "6.0.0"
+      }
+    },
+    {
+      "identity" : "visualeffectview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/efremidze/VisualEffectView",
+      "state" : {
+        "revision" : "d18895b4ad2506ebbed50dc1f193efb8ff44738c",
+        "version" : "6.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
