@@ -108,7 +108,11 @@ private extension MKAlertController {
         visualEffectView.blurRadius = overlay.overlayBlurRadius
         visualEffectView.colorTint = overlay.overlayTintColor
         visualEffectView.colorTintAlpha = overlay.overlayTintAlpha
-        visualEffectView.saturation = overlay.overlaySaturation
+        // CocoaPods 目前仍解析到 VisualEffectView 5.0，该版本没有 saturation。
+        let effectView = visualEffectView as NSObject
+        if effectView.responds(to: Selector(("setSaturation:"))) {
+            effectView.setValue(overlay.overlaySaturation, forKey: "saturation")
+        }
         visualEffectView.scale = overlay.overlayScale
         visualEffectView.isUserInteractionEnabled = true
         visualEffectView.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(overlayTapped)))

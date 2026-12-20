@@ -31,7 +31,7 @@ let package = Package(
             .product(name: "MKImageTitleButton", package: "MKImageTitleButton"),
             .product(name: "SnapKit", package: "SnapKit"),
             .product(name: "VisualEffectView", package: "VisualEffectView")
-        ]),
+        ], path: "MKAlertController/Classes"),
         .testTarget(name: "MKAlertControllerTests", dependencies: ["MKAlertController"])
     ]
 )

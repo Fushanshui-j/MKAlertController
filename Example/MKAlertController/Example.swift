@@ -1,29 +1,6 @@
 import MKAlertController
 import UIKit
 
-@main
-final class MKAppDelegate: UIResponder, UIApplicationDelegate {
-    func application(_ application: UIApplication, configurationForConnecting session: UISceneSession,
-                     options: UIScene.ConnectionOptions) -> UISceneConfiguration {
-        let configuration = UISceneConfiguration(name: nil, sessionRole: session.role)
-        configuration.delegateClass = MKSceneDelegate.self
-        return configuration
-    }
-}
-
-final class MKSceneDelegate: UIResponder, UIWindowSceneDelegate {
-    var window: UIWindow?
-
-    func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options: UIScene.ConnectionOptions) {
-        guard let scene = scene as? UIWindowScene else { return }
-        MKAlertConfig.appearance.alertCornerRadius = 20
-        let window = UIWindow(windowScene: scene)
-        window.rootViewController = MKExampleController()
-        window.makeKeyAndVisible()
-        self.window = window
-    }
-}
-
 final class MKExampleController: UIViewController {
     private let result = UILabel()
 
